@@ -1,0 +1,9 @@
+{
+  "name": "Lampa",
+  "version": "4.8",
+  "new_install_prompt_erase": false,
+  "builds": [
+    { "chipFamily": "ESP32-C3",
+      "parts": [ { "path": "lampa.bin", "offset": 0 } ] }
+  ]
+}
