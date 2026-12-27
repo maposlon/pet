@@ -1,0 +1,9 @@
+{
+  "name": "Lampa – pronalazak pinova",
+  "version": "1.0",
+  "new_install_prompt_erase": false,
+  "builds": [
+    { "chipFamily": "ESP32-C3",
+      "parts": [ { "path": "pinovi.bin", "offset": 0 } ] }
+  ]
+}
